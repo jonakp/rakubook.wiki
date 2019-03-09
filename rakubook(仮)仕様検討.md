@@ -21,7 +21,7 @@ User モデル
 | password | パスワード | String ||
 
 - 読書履歴
-ReadingHistory モデル
+Reading モデル
 
 |命名|概要|データ型||
 |:--|:---|:-----|:--|
