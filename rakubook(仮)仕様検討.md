@@ -27,6 +27,6 @@ ReadingHistory モデル
 |:--|:---|:-----|:--|
 | name | 名前 | String | (※) |
 | price | 価格 | Integer | (※) |
-| user_id | 登録ユーザ | リファレンス | (※) |
+| user_id | 登録ユーザ | reference | (※) |
 
 (※) name, price, user_idでユニーク制約
