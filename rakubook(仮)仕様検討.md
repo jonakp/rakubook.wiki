@@ -20,7 +20,7 @@ User モデル
 | email | メールアドレス | String | ユニーク制約 |
 | password | パスワード | String ||
 
-- ユーザ情報
+- 読書履歴登録情報
 ReadingHistory モデル
 
 |命名|概要|データ型||
