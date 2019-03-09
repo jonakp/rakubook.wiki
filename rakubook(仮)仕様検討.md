@@ -21,15 +21,6 @@ User モデル
 | password | パスワード | String ||
 
 - ユーザ情報
-User モデル
-
-|命名|概要|データ型||
-|:--|:---|:-----|:--|
-| name | 名前 | String | |
-| email | メールアドレス | String | ユニーク制約 |
-| password | パスワード | String ||
-
-- ユーザ情報
 ReadingHistory モデル
 
 |命名|概要|データ型||
